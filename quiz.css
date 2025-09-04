@@ -1,0 +1,89 @@
+*{
+    margin:0px;
+    padding: 0px;
+    /* border:border-box; */
+}
+body{
+    background-image: url('water.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+   
+    margin-top: 100px;
+    
+
+}
+.flower{
+    height: 150px;
+    width: 150px;
+    
+    z-index: 1;
+    background-image: url('flower.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.quiz{
+height: 500px;
+width: 700px;
+background:linear-gradient(45deg, lightblue, blue);
+/* border: 10px solid red; */
+ 
+}
+/* .PARA{
+    background-color: white;
+} */
+h3{
+    text-align: center;
+    color: white;
+
+}
+p{
+    height:100px;
+    width:400px;
+    margin: 20px 0px 0px  150px;
+    font-style: italic;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+}
+ .option{
+    height:50px;
+    width: 400px;
+    background-color:white;
+    border-radius: 20px;
+    margin: 5px;
+    margin-left: 130px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1rem;
+    font-style: italic;
+    
+}
+.option:active{
+    background-color: aqua;
+}
+.A{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    border: 2px solid rgb(26, 240, 168);
+    padding: 8px;
+    margin-left:   10px;
+    font-size: 1rem;
+     margin-right: 29px;
+}
+.A:hover{
+    background-color: darkcyan;
+}
+.banana{
+    height: 133px;
+    width: 150px;
+    
+    margin-left: 550px;
+    background-image: url('banana.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-top-left-radius: 10px;
+}
